@@ -20,3 +20,5 @@ DerivedData
 Carthage/Checkouts
 Gemfile
 Gemfile.lock
+config.bat
+node_modules
